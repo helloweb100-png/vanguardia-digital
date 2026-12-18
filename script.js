@@ -395,11 +395,11 @@ document.documentElement.classList.add("js");
     const sec = $("#historia"); if (!sec) return;
     const n30 = $("#n30");
     const upd = () => {
-      if (reduce()) { sec.style.setProperty("--c", 1); sec.style.setProperty("--t", 1); if (n30) n30.textContent = "30"; return; }
+      if (reduce()) { sec.style.setProperty("--c", 1); sec.style.setProperty("--t", 1); if (n30) n30.textContent = "1995"; return; }
       const p = progress(sec);
       sec.style.setProperty("--c", ease(clamp(p / .45)).toFixed(3));
       sec.style.setProperty("--t", clamp((p - .45) / .25).toFixed(3));
-      if (n30) n30.textContent = String(Math.round(30 * clamp((p - .45) / .4)));
+      if (n30) n30.textContent = String(Math.round(1995 * clamp((p - .45) / .4)));
     };
     upd(); onFrame(upd);
   });

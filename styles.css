@@ -158,6 +158,7 @@ html.js.ready .hero h1 .w{animation:wordIn .9s var(--ease) forwards;animation-de
 .hero-cta{display:flex;flex-direction:column;gap:12px;margin-top:32px}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:40px;background:var(--linea);border:1px solid var(--linea);border-radius:8px;overflow:hidden}
 .stats li{background:rgba(10,10,13,.82);padding:14px 16px;display:grid;gap:2px}
+.stats li:last-child{grid-column:1/-1}
 .stats b{font-family:var(--f-m);font-size:1.5rem;font-weight:600;color:#fff}
 .stats span{font-family:var(--f-m);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-o);line-height:1.4}
 .scroll-cue{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:8px;font-family:var(--f-m);font-size:.6rem;letter-spacing:.3em;color:var(--muted-o)}
@@ -448,6 +449,9 @@ html.js .fq.open .fq-a{grid-template-rows:1fr}
 .datos .mono{font-size:.62rem;letter-spacing:.2em;color:var(--rojo)}
 .datos a,.datos p{text-decoration:none;font-size:1.05rem;word-break:break-word}
 .datos a:hover{color:var(--rojo)}
+.wa-duo{display:grid;gap:10px;margin-top:8px}
+.datos .wa-duo .btn{font-size:.95rem}
+.datos .wa-duo .btn:hover{color:#fff}
 .sign{margin-top:32px;perspective:900px;width:min(260px,70%)}
 .sign img{width:100%;height:auto;transform:rotateX(var(--sx,0deg)) rotateY(var(--sy,0deg));animation:signFloat 6s ease-in-out infinite;filter:drop-shadow(0 20px 40px rgba(228,22,30,.35))}
 @keyframes signFloat{0%,100%{translate:0 0}50%{translate:0 -12px}}
@@ -494,7 +498,9 @@ html.js .fq.open .fq-a{grid-template-rows:1fr}
 @media (min-width:640px){
   .promo{font-size:.7rem}
   .hero-cta{flex-direction:row;flex-wrap:wrap}
-  .stats{grid-template-columns:repeat(4,1fr)}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stats li:last-child{grid-column:auto}
+  .wa-duo{grid-template-columns:1fr 1fr}
   .wall{grid-template-columns:repeat(3,1fr)}
   .ktab{flex-basis:46%}
   .sucs{grid-template-columns:1fr auto 1fr;align-items:center}
